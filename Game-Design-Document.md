@@ -1,11 +1,11 @@
 ## Table of Contents
   * [Game Design](#game-design)
-    * [Objective] 
-    * [Gameplay Mechanics] 
-    * [Level Design]  
+    * [Objective](#objective) 
+    * [Gameplay Mechanics](#gameplay-mechanics) 
+    * [Level Design](#level-design)  
   * [Technical](#technical)
-    * [Scenes] 
-    * [Controls/Input] 
+    * [Scenes](#scenes) 
+    * [Controls/Input](#controls/input) 
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
