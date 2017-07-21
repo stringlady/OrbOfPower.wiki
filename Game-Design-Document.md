@@ -38,13 +38,13 @@ My game is an infinite so basically the game would look like different islands a
 * The main menu screen would be to press play long with the game name along with Land and sea in the background.
 
 #### Controls/Input
-The player will interact by the tapping the screen to jump. And while they are in the sea they will be outlining their finger to swim r i might use a joystick if appropriate.
+The player will interact by the tapping the screen to jump. And while they are in the sea they will be outlining their finger to swim or I might use a joystick if appropriate.
 
 #### Classes/SKS
 * Classes
   * I will need an orb class in order to implement the code for the power-ups to work along with code for the player specifically and controls for the player. 
 * SKS
-  * I will need to create a player sks file as well as a Game scene, Sea scene, and Land scene, Along with orb ski scene
+  * I will need to create a player sks file as well as a Game scene, Sea scene, and Land scene, Along with orb scene
 
 [Back to top ^](#)
 
