@@ -1,11 +1,11 @@
 ## Table of Contents
   * [Game Design](#game-design)
-    * [Objective] The goal of my game is for people to play it and have fun. I want my game to be very unique and standout and it makes other people show their friends and it goes around.
-    * [Gameplay Mechanics] The core loop is that the player, through a series of power-ups, is able to transition from land to sea and without those specific power-ups, the player cannot transition to land or sea. 
-    * [Level Design] My game is an infinite so basically the game would look like different islands and you have to jump over things and soon as the jumping stops, a sea power-up will come and you are able to go in the sea and floating islands will be there and you can with jump or go under the island and other things might come up like sponge in your way. 
+    * [Objective] 
+    * [Gameplay Mechanics] 
+    * [Level Design]  
   * [Technical](#technical)
-    * [Scenes] The main menu screen would be to press play long with the game name along with Land and sea in the background.
-    * [Controls/Input] The player will interact by the tapping the screen to jump. And while they are in the sea they will be outlining their finger to swim.
+    * [Scenes] 
+    * [Controls/Input] 
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of my game is for people to play it and have fun. I want my game to be very unique and standout and it makes other people show their friends and it goes around.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The core loop is that the player, through a series of power-ups, is able to transition from land to sea and without those specific power-ups, the player cannot transition to land or sea. 
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+My game is an infinite so basically the game would look like different islands and you have to jump over things and soon as the jumping stops, a sea power-up will come and you are able to go in the sea and floating islands will be there and you can with jump or go under the island and other things might come up like sponge in your way.
 
 [Back to top ^](#)
 
@@ -35,16 +35,16 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* The main menu screen would be to press play long with the game name along with Land and sea in the background.
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The player will interact by the tapping the screen to jump. And while they are in the sea they will be outlining their finger to swim r i might use a joystick if appropriate.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * I will need an orb class in order to implement the code for the power-ups to work along with code for the player specifically and controls for the player. 
 * SKS
-  * [list SKS files you will need to create]
+  * I will need to create a player sks file as well as a Game scene, Sea scene, and Land scene, Along with orb ski scene
 
 [Back to top ^](#)
 
@@ -55,24 +55,24 @@
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* My goal is to set up my game scenes and get the physics and everything working like the core loop working and the character able to transition from land to sea.
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* If I didn't already get the player to transition from land to sea and make sure that the character is not able to transition without these powers-ups. 
 
 #### Week 3
-* [goals for the week]
+* If not finished already make sure the power-ups work as well as starting to get the actual character into the scene by picking out a sprite from the websites.
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Adding the obstacles into both land and sea along wth finishing up adding the character and sprites.
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Editing some little things along with, if I can adding more orbs to do certain things, but only if I can.
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* No more adding new properties and editing and making sure I have a working product for demo day.
 
 [Back to top ^](#)
