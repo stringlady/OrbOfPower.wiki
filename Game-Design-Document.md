@@ -19,14 +19,14 @@
 
 ### Game Design
 
-#### Objective
+#### Objective //Players
 The goal of my game is for people to play it and have fun. I want my game to be very unique and standout and it makes other people show their friends and it goes around.
 
-#### Gameplay Mechanics
+#### Gameplay Mechanics 
 The core loop is that the player, through a series of power-ups, is able to transition from land to sea and without those specific power-ups, the player cannot transition to land or sea. 
 
 #### Level Design
-My game is an infinite so basically the game would look like different islands and you have to jump over things and soon as the jumping stops, a sea power-up will come and you are able to go in the sea and floating islands will be there and you can with jump or go under the island and other things might come up like sponge in your way.
+My game is an infinite runner so basically the game would look like different islands and you have to jump over things and soon as the jumping stops, a sea power-up will come and you are able to go in the sea and floating islands will be there and you can with jump or go under the island and other things might come up like sponge in your way.
 
 [Back to top ^](#)
 
@@ -42,9 +42,17 @@ The player will interact by the tapping the screen to jump. And while they are i
 
 #### Classes/SKS
 * Classes
-  * I will need an orb class in order to implement the code for the power-ups to work along with code for the player specifically and controls for the player. 
+  * - orb
+    - player
+    - gamescene
+    - mainmenu
+
 * SKS
-  * I will need to create a player sks file as well as a Game scene, Sea scene, and Land scene, Along with orb scene
+  *  - gamescene
+     - seascene
+     - landscene
+     - orbscene
+
 
 [Back to top ^](#)
 
@@ -52,20 +60,27 @@ The player will interact by the tapping the screen to jump. And while they are i
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+//List MVP goal
+- 
+
 
 #### Week 1
 _planing your game_
-* My goal is to set up my game scenes and get the physics and everything working like the core loop working and the character able to transition from land to sea.
-
 #### Week 2
 _finishing a playable build_
-* If I didn't already get the player to transition from land to sea and make sure that the character is not able to transition without these powers-ups. 
 
+- Set up all game scenes (2 hours)
+- Get the core loop working (4 hours)
+- Get physics working (3 hours)
+- Can't transition without power-ups  (2 days) 
 #### Week 3
-* If not finished already make sure the power-ups work as well as starting to get the actual character into the scene by picking out a sprite from the websites.
 
+- Get all my sprites and art into the game (2 days)
+- Get the power-ups to work (2 days) 
 #### Week 4
-* Adding the obstacles into both land and sea along wth finishing up adding the character and sprites.
+
+- Adding obstacles (2 hours)
+- Add more orbs (depends on how much I add) 
 
 #### Week 5
 _starting the polish_
